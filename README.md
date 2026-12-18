@@ -119,7 +119,7 @@ Yes, from a separate endpoint. `POST /v1/monitor/bing` returns the organic resul
 
 ### What does a request cost?
 
-4 credits on the async API, the same as Google AI Mode. A sync request adds 2 credits, and a US state adds 2 more ([pricing](https://cloro.com/pricing/)).
+4 credits, sync or async, the same as Google AI Mode. A US state adds 2 credits ([pricing](https://cloro.com/pricing/)).
 
 ### What is the recommended timeout?
 
